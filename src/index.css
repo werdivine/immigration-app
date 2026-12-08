@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-navy-950: #071936;
+  --color-navy-900: #0b2449;
+  --color-navy-800: #123461;
+  --color-navy-700: #1a457c;
+  --color-navy-100: #e7eef7;
+  --color-navy-50: #f3f6fb;
+
+  --color-amber-600: #c96f07;
+  --color-amber-500: #e07f0e;
+  --color-amber-400: #f3921b;
+  --color-amber-100: #fef3e2;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.wwics-amber-btn {
+  background: linear-gradient(135deg, #f3921b 0%, #e07f0e 100%);
+}
+
+.wwics-amber-btn:hover {
+  background: linear-gradient(135deg, #f69f34 0%, #d47509 100%);
+}

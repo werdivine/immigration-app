@@ -1,0 +1,6 @@
+{
+  "name": "WWICS Group — Global Immigration & Resettlement Consultancy",
+  "description": "Worldwide Immigration Consultancy Services (WWICS) — Skilled Immigration, Study Abroad, Business & Investor Visas, and Citizenship by Investment across Canada, Australia, USA, UK, New Zealand, Europe, and the Caribbean.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
